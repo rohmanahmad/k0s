@@ -29,7 +29,7 @@ jobs:
       - name: Build image
         run: docker build -t k0s-lab-app:ci ./app
       - name: Scan image dengan Trivy
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@0.77.0
         with:
           image-ref: k0s-lab-app:ci
           severity: CRITICAL,HIGH
